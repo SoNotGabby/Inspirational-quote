@@ -31,16 +31,22 @@ struct HappyView: View {
         VStack(spacing: 25) {
             
             Text(currentQuote)
-                .font(.title3)
+                .font(Font.custom("Bodoni 72 Oldstyle", size: 35))
                 .multilineTextAlignment(.center)
                 .padding()
             Toggle("Include Bible verses", isOn: $showBibleVerses)
                 .padding(.horizontal)
+                .font(Font.custom("Bodoni 72 Oldstyle", size: 27))
             
             Button("New Quote"){
                 getRandomQuote()
             }
-            .buttonStyle(.borderedProminent)
+            .frame(width: 145)
+            .font(Font.custom("Bodoni 72 Oldstyle", size: 30))
+            .padding()
+            .background(Color(.yelloww))
+            .foregroundStyle(.black)
+            .clipShape(RoundedRectangle(cornerRadius:10))
             .padding()
             // back button
             .navigationBarTitleDisplayMode( .inline )
