@@ -19,7 +19,19 @@ var body: some View {
                             .frame(width: 100)
                             .font(Font.custom("Bodani 72 Oldstyle", size: 45))
                             .padding()
+                            .background(Color(.pink))
+                            .foregroundStyle(.white)
+                            .clipShape(RoundedRectangle(cornerRadius:10))
             }
+                    .simultaneousGesture(TapGesture().onEnded {
+                        { withAnimation(.none) {} }
+                        NavigationLink(destination:AngryView()) {
+                            Text("Angry")
+                                .frame(width: 100)
+                                .font(Font.custom("Bodani 72 Oldstyle", size: 40))
+                                .padding()
+                        }
+                    }
             }
         }
     }
