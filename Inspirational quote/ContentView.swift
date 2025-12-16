@@ -44,6 +44,16 @@ struct ContentView: View {
                                                 .clipShape(RoundedRectangle(cornerRadius: 10))
                                         }
                                         .simultaneousGesture(TapGesture().onEnded { withAnimation(.none) {} })
+                    NavigationLink(destination: AnxiousView()) {
+                                           Text("Anxious")
+                                               .frame(width: 100)
+                                               .font(Font.custom("Bodoni 72 Oldstyle", size: 40))
+                                               .padding()
+                                               .background(Color(.pink))
+                                               .foregroundStyle(.white)
+                                               .clipShape(RoundedRectangle(cornerRadius: 10))
+                                       }
+                                       .simultaneousGesture(TapGesture().onEnded { withAnimation(.none) {} })
                     Spacer()
                 }
                 .padding()
