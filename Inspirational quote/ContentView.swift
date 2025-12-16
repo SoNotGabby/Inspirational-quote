@@ -26,7 +26,7 @@ struct ContentView: View {
                     .simultaneousGesture(TapGesture().onEnded { withAnimation(.none) {} })
                     NavigationLink(destination:AngryView()) {
                         Text("Angry")
-                            .frame(width: 100)
+                            .frame(width: 99)
                             .font(Font.custom("Bodani 72 Oldstyle", size: 40))
                             .padding()
                             .background(Color(.pink))
@@ -34,6 +34,16 @@ struct ContentView: View {
                             .clipShape(RoundedRectangle(cornerRadius:10))
                     }
                     .simultaneousGesture(TapGesture().onEnded { withAnimation(.none) {} })
+                    NavigationLink(destination: AngryView()) {
+                                            Text("Happy")
+                                                .frame(width: 100)
+                                                .font(Font.custom("Bodoni 72 Oldstyle", size: 40))
+                                                .padding()
+                                                .background(Color(.pink))
+                                                .foregroundStyle(.white)
+                                                .clipShape(RoundedRectangle(cornerRadius: 10))
+                                        }
+                                        .simultaneousGesture(TapGesture().onEnded { withAnimation(.none) {} })
                     Spacer()
                 }
                 .padding()
