@@ -6,14 +6,14 @@
 //
 
 import SwiftUI
-var body: some View {
-    NavigationStack {
-        ZStack {
-            
-            Color("Background").ignoresSafeArea(.all)
+struct ContentView: View {
+    var body: some View {
+        NavigationStack {
+            ZStack {
+                Color("Background").ignoresSafeArea(.all)
                 VStack {
-                Text("Inspired")
-                Text ("What are you feeling?")
+                    Text("Inspired")
+                    Text ("What are you feeling?")
                     NavigationLink(destination: SadView()) {
                         Text("Sad")
                             .frame(width: 100)
@@ -22,28 +22,27 @@ var body: some View {
                             .background(Color(.pink))
                             .foregroundStyle(.white)
                             .clipShape(RoundedRectangle(cornerRadius:10))
-            }
-                    .simultaneousGesture(TapGesture().onEnded {
-                        { withAnimation(.none) {} }
-                        NavigationLink(destination:AngryView()) {
-                            Text("Angry")
-                                .frame(width: 100)
-                                .font(Font.custom("Bodani 72 Oldstyle", size: 40))
-                                .padding()
-                                .background(Color(.pink))
-                                .foregroundStyle(.white)
-                                .clipShape(RoundedRectangle(cornerRadius:10))
-                        }
-                        .simultaneousGesture(TapGesture().onEnded {
-                            { withAnimation(.none) {} }
-                                    Spacer()
-                            }
+                    }
+                    .simultaneousGesture(TapGesture().onEnded { withAnimation(.none) {} })
+                    NavigationLink(destination:AngryView()) {
+                        Text("Angry")
+                            .frame(width: 100)
+                            .font(Font.custom("Bodani 72 Oldstyle", size: 40))
                             .padding()
-                        }
-                        .navigationViewStyle(.stack)
+                            .background(Color(.pink))
+                            .foregroundStyle(.white)
+                            .clipShape(RoundedRectangle(cornerRadius:10))
+                    }
+                    .simultaneousGesture(TapGesture().onEnded { withAnimation(.none) {} })
+                    Spacer()
                 }
+                .padding()
             }
+            .navigationViewStyle(.stack)
         }
-    #Preview {
-        ContentView()
     }
+}
+    
+#Preview {
+    ContentView()
+}
