@@ -15,17 +15,21 @@ struct FearView: View {
     currentQuote = ""
     //regular quotes
     let regularQuotes = [
-        "This feeling will pass.",
-        "You are stronger than you think.",
-        "One step at a time.",
-        "You are not alone."
+        "“You are braver than the fear telling you to stop.”",
+        "Fear doesn’t mean you’re weak—it means you’re about to grow.",
+        "Even in fear, take one small step forward. That is courage.",
+        "Fear may be loud, but it doesn’t get to decide who you become.",
+        "Fear shows up when something matters—it doesn’t mean you can’t handle it",
+        "Courage can be quiet and still count"
     ]
     //Bible verses
     let bibleQuotes = [
-        "The Lord is close to the brokenhearted. - Psalm 34:18",
-        "Cast your cares on Him. - 1 Peter 5:7",
-        "Do not be anxious about anything. - Philippians 4:6",
-        "He gives strength to the weary. - Isaiah 40:29"
+        "For God has not given us a spirit of fear, but of power, love, and a sound mind — 2 Timothy 1:7",
+        "When I am afraid, I put my trust in You — Psalm 56:3",
+        "Be strong and courageous. Do not be afraid… for the Lord your God is with you wherever you go — Joshua 1:9",
+        "The Lord is my light and my salvation—whom shall I fear? — Psalm 27:1",
+        "Do not fear, for I am with you; do not be dismayed, for I am your God. — Isaiah 41:10",
+        "Even though I walk through the darkest valley, I will fear no evil, for You are with me. — Psalm 23:4"
     ]
     var body: some View {
         VStack(spacing: 25) {

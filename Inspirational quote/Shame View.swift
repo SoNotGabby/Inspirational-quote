@@ -15,17 +15,21 @@ struct ShameView: View {
     currentQuote = ""
     //regular quotes
     let regularQuotes = [
-        "This feeling will pass.",
-        "You are stronger than you think.",
-        "One step at a time.",
-        "You are not alone."
+        "Your past does not cancel your worth.",
+        "Grace speaks louder than guilt.",
+        "You are seen with compassion.",
+        "You are allowed to grow beyond the moment you regret",
+        "You are not the worst thing you’ve ever done.",
+        "Healing begins when you stop punishing yourself."
     ]
     //Bible verses
     let bibleQuotes = [
-        "The Lord is close to the brokenhearted. - Psalm 34:18",
-        "Cast your cares on Him. - 1 Peter 5:7",
-        "Do not be anxious about anything. - Philippians 4:6",
-        "He gives strength to the weary. - Isaiah 40:29"
+        "Those who look to Him are radiant; their faces are never covered with shame. — Psalm 34:5",
+        "There is now no condemnation for those who are in Christ Jesus. — Romans 8:1",
+        "Instead of shame, you will receive a double portion. — Isaiah 61:7",
+        "I will restore to you the years the locusts have eaten. — Joel 2:25",
+        "If anyone is in Christ, they are a new creation. — 2 Corinthians 5:17",
+        "Those who hope in the Lord will renew their strength. — Isaiah 40:31"
     ]
     var body: some View {
         VStack(spacing: 25) {

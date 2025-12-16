@@ -15,17 +15,21 @@ struct AnxiousView: View {
     currentQuote = ""
     //regular quotes
     let regularQuotes = [
-        "This feeling will pass.",
-        "You are stronger than you think.",
-        "One step at a time.",
-        "You are not alone."
+        "Peace begins when fear is released",
+        "You are not carrying this alone.",
+        "Calm follows trust.",
+        "This feeling will pass, even if it doesn’t feel like it right now.",
+        "You are safe in this moment, even if your thoughts say otherwise",
+        "Breathe—nothing needs to be solved all at once"
     ]
     //Bible verses
     let bibleQuotes = [
-        "The Lord is close to the brokenhearted. - Psalm 34:18",
-        "Cast your cares on Him. - 1 Peter 5:7",
-        "Do not be anxious about anything. - Philippians 4:6",
-        "He gives strength to the weary. - Isaiah 40:29"
+        "Cast all your anxiety on Him because He cares for you. — 1 Peter 5:7",
+        "Do not be anxious about anything… and the peace of God will guard your hearts. — Philippians 4:6–7",
+        "When I am afraid, I put my trust in You. — Psalm 56:3",
+        "Peace I leave with you… Do not let your hearts be troubled. — John 14:27",
+        "he Lord is near to all who call on Him. — Psalm 145:18",
+        "Be still, and know that I am God. — Psalm 46:10"
     ]
     var body: some View {
         VStack(spacing: 25) {

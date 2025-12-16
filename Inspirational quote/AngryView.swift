@@ -15,17 +15,21 @@ struct AngryView: View {
     currentQuote = ""
     //regular quotes
     let regularQuotes = [
-        "This feeling will pass.",
-        "You are stronger than you think.",
-        "One step at a time.",
-        "You are not alone."
+        "Pause before reacting.",
+        "Anger is a signal, not a solution.",
+        "Choose peace over control.",
+        "Let go so healing can begin.",
+        "Your anger is valid, but it doesn’t have to control you",
+        "Strong feelings don’t make you a bad person"
     ]
     //Bible verses
     let bibleQuotes = [
-        "The Lord is close to the brokenhearted. - Psalm 34:18",
-        "Cast your cares on Him. - 1 Peter 5:7",
-        "Do not be anxious about anything. - Philippians 4:6",
-        "He gives strength to the weary. - Isaiah 40:29"
+        "Everyone should be quick to listen, slow to speak, and slow to become angry. — James 1:19",
+        "In your anger do not sin. — Ephesians 4:26",
+        "A gentle answer turns away wrath. — Proverbs 15:1",
+        "Refrain from anger and turn from wrath. — Psalm 37:8",
+        "A gentle answer turns away wrath, but a harsh word stirs up anger. — Proverbs 15:1",
+        "The Lord is compassionate and gracious, slow to anger. — Psalm 103:8"
     ]
     var body: some View {
         VStack(spacing: 25) {

@@ -15,17 +15,21 @@ struct HappyView: View {
     currentQuote = ""
     //regular quotes
     let regularQuotes = [
-        "This feeling will pass.",
-        "You are stronger than you think.",
-        "One step at a time.",
-        "You are not alone."
+        "Joy is a gift meant to be shared.",
+        "Happiness grows when gratitude leads.",
+        "True joy comes from knowing you are loved.",
+        "Joy is strength, not weakness.",
+        "Let yourself enjoy the good moments without questioning them.",
+        "Happiness doesn’t have to be loud to be real."
     ]
     //Bible verses
     let bibleQuotes = [
-        "The Lord is close to the brokenhearted. - Psalm 34:18",
-        "Cast your cares on Him. - 1 Peter 5:7",
-        "Do not be anxious about anything. - Philippians 4:6",
-        "He gives strength to the weary. - Isaiah 40:29"
+        "This is the day the Lord has made; let us rejoice and be glad in it. — Psalm 118:24",
+        "Give thanks to the Lord, for He is good. — Psalm 107:1",
+        "May the God of hope fill you with all joy and peace as you trust in Him. — Romans 15:13",
+        "The joy of the Lord is your strength. — Nehemiah 8:10",
+        "Every good and perfect gift is from above.— James 1:17",
+        "A joyful heart is good medicine. — Proverbs 17:22"
     ]
     var body: some View {
         VStack(spacing: 25) {

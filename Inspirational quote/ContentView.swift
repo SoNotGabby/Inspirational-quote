@@ -11,8 +11,13 @@ struct ContentView: View {
         NavigationStack {
             ZStack {
                 VStack {
+                    
                     Text ("What are you feeling?")
                         .font(Font.custom("Bodoni 72 Oldstyle", size: 40))
+                    Image(systemName: "camera.macro")
+                        .font(Font.custom("Bodoni 72 Oldstyle", size: 80))
+                        .padding()
+                        .foregroundStyle(.black)
                     HStack {
                         NavigationLink(destination: SadView()) {
                             Text("Sad")
