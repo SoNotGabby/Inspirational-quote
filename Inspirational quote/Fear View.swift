@@ -1,0 +1,74 @@
+//
+//  Fear View.swift
+//  Inspirational quote
+//
+//  Created by gabrielle on 12/15/25.
+//
+
+import SwiftUI
+
+struct FearView: View {
+    @Environment(\.dismiss) var dismiss // back button
+    @State private var
+    showBibleVerses = true
+    @State private var
+    currentQuote = ""
+    //regular quotes
+    let regularQuotes = [
+        "This feeling will pass.",
+        "You are stronger than you think.",
+        "One step at a time.",
+        "You are not alone."
+    ]
+    //Bible verses
+    let bibleQuotes = [
+        "The Lord is close to the brokenhearted. - Psalm 34:18",
+        "Cast your cares on Him. - 1 Peter 5:7",
+        "Do not be anxious about anything. - Philippians 4:6",
+        "He gives strength to the weary. - Isaiah 40:29"
+    ]
+    var body: some View {
+        VStack(spacing: 25) {
+            
+            Text(currentQuote)
+                .font(.title3)
+                .multilineTextAlignment(.center)
+                .padding()
+            Toggle("Include Bible verses", isOn: $showBibleVerses)
+                .padding(.horizontal)
+            
+            Button("New Quote"){
+                getRandomQuote()
+            }
+            .buttonStyle(.borderedProminent)
+            .padding()
+            // back button
+            .navigationBarTitleDisplayMode( .inline )
+            .navigationBarBackButtonHidden(true)
+            .toolbar {
+                ToolbarItem(placement: .navigationBarLeading) {
+                    Button(action: { dismiss() }) {
+                        HStack(spacing: 4) {
+                        }
+                        Image(systemName: "chevron.left")
+                        Text("Back")
+                    }
+                }
+            }
+        }
+        .onAppear {
+            getRandomQuote()
+        }
+        .onChange(of:showBibleVerses){
+            getRandomQuote()
+        }
+    }
+        func getRandomQuote(){
+            let quotes = showBibleVerses ? bibleQuotes + regularQuotes : regularQuotes
+            
+            currentQuote = quotes.randomElement() ?? ""
+        }
+    }
+    #Preview {
+        FearView()
+    }
